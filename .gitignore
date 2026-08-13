@@ -1,0 +1,22 @@
+# Never commit secrets or local state.
+#
+# The upstream checkout lives at ~/whatsapp-mcp, outside this repo, so the
+# token and message database are not reachable from here. These entries are
+# belt-and-braces in case anyone clones upstream into a subdirectory.
+
+.bridge-token
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+store/
+whatsapp-mcp/
+
+.env
+.env.*
+!.env.example
+
+claude_desktop_config.json
+*.bak-*
+
+.DS_Store
